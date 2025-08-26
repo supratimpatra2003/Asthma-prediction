@@ -1,0 +1,6 @@
+{
+  "test_accuracy": 99.4,
+  "test_auc": 99.98588550156006,
+  "n_train": 8000,
+  "n_test": 2000
+}
